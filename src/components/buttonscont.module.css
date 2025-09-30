@@ -1,0 +1,11 @@
+.buttonscontainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.button {
+  height: 70px;
+  width: 70px;
+  margin: 8px;
+  font-weight: 600;
+}
